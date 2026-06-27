@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>1 - Análise de Negócios — FinTrack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #0F172A;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 24px;
+      background-color: #FFFFFF;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #1E3A8A;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      border-bottom: 2px solid #E2E8F0;
+      padding-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1E40AF;
+      margin-top: 32px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2563EB;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p,
+    li {
+      font-size: 15px;
+      color: #334155;
+    }
+
+    .meta-box {
+      background-color: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 28px;
+    }
+
+    .meta-box table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .meta-box td {
+      padding: 4px 0;
+      font-size: 14px;
+    }
+
+    .meta-box td.label {
+      font-weight: 600;
+      color: #475569;
+      width: 120px;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      border: 1px solid #E2E8F0;
+      padding: 12px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    table.data-table th {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      font-weight: 600;
+    }
+
+    table.data-table tr:nth-child(even) {
+      background-color: #F8FAFC;
+    }
+
+    .mermaid {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 16px 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .instruction-print {
+      background-color: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      color: #1E40AF;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    @media print {
+      .instruction-print {
+        display: none;
+      }
+
+      body {
+        margin: 20px;
+      }
+    }
+  </style>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: 'default' });
+  </script>
+</head>
+
+<body>
+
+  <div class="instruction-print">
+    💡 <strong>Dica de Entrega:</strong> Abra este arquivo no seu navegador (Chrome, Edge ou Firefox), clique com o
+    botão direito e selecione <strong>Imprimir</strong> (ou use Ctrl+P). Escolha a opção <strong>"Salvar como
+      PDF"</strong> para gerar a versão final para entrega. Lembre-se de editar os nomes dos integrantes abaixo se
+    necessário.
+  </div>
+
+  <h1>1 - Análise de Negócios</h1>
+
+  <div class="meta-box">
+    <table>
+      <tr>
+        <td class="label">Projeto:</td>
+        <td>FinTrack — Sistema de Gestão Financeira Pessoal Inteligente</td>
+      </tr>
+      <tr>
+        <td class="label">Disciplina:</td>
+        <td>Engenharia de Requisitos</td>
+      </tr>
+      <tr>
+        <td class="label">Professor:</td>
+        <td>Sérgio Haddad</td>
+      </tr>
+      <tr>
+        <td class="label">Integrantes:</td>
+        <td>
+          Caio Enrique Inácio de Almeida – RA: 22511160
+
+          Felipe Gabriel Oliveira da Silva – RA: 22510866
+
+          Matheus Oliveira da Silva – RA: 22510869<br>
+          Fábio Tomaz Reges – RA: 225111095<br>
+          Arthur Borges Rodrigues da Silva – RA: 22507537<br>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <h2>1. Análise Institucional e Funcional</h2>
+  <p>
+    No cenário macroeconômico contemporâneo, a gestão de finanças pessoais tornou-se uma competência essencial para a
+    estabilidade socioeconômica individual e familiar. O advento de cartões de crédito facilitados, compras por impulso
+    impulsionadas pelo comércio eletrônico e a diversidade de meios de pagamento (PIX, cartões, transferências) geram um
+    volume massivo de transações financeiras diárias de difícil rastreamento manual.
+  </p>
+  <p>
+    O <strong>FinTrack</strong> surge como uma solução de software interativa e de rápida usabilidade, focada na
+    centralização do registro de despesas, controle orçamentário granular por categoria, gerenciamento de limites
+    críticos e apoio cognitivo através de alertas de proximidade de estouro de orçamento. O propósito é oferecer ao
+    usuário (aqui denominado "Cliente" na análise institucional) uma interface transparente e de rápida entrada de dados
+    para que a tarefa de monitoramento financeiro não seja abandonada por complexidade operacional.
+  </p>
+
+  <h2>2. Identificação do Problema e Necessidades</h2>
+  <p>
+    Através de rodadas de entrevistas estruturadas com potenciais usuários de planilhas financeiras convencionais,
+    identificou-se os seguintes problemas críticos:
+  </p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome do Problema</th>
+        <th>Descrição da Necessidade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>P-01</strong></td>
+        <td>Fricção no lançamento de despesa</td>
+        <td>O ato de abrir planilhas complexas desmotiva o usuário. Há necessidade de um sistema mobile de preenchimento
+          rápido (Quick Entry).</td>
+      </tr>
+      <tr>
+        <td><strong>P-02</strong></td>
+        <td>Falta de visibilidade de orçamentos</td>
+        <td>O usuário gasta por categoria sem saber quanto resta até o final do mês. Há necessidade de progresso visual
+          de gastos por categoria.</td>
+      </tr>
+      <tr>
+        <td><strong>P-03</strong></td>
+        <td>Falta de alertas preventivos</td>
+        <td>O usuário só percebe que extrapolou a meta orçamentária no fechamento da fatura. Há necessidade de alertas
+          automáticos em níveis críticos de gastos (70% e 90%).</td>
+      </tr>
+      <tr>
+        <td><strong>P-04</strong></td>
+        <td>Falta de consolidação multiplataforma</td>
+        <td>Dificuldade em visualizar dados de forma analítica no celular e registrar dados de forma ágil na web. Há
+          necessidade de sincronização e relatórios estruturados.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. Mapeamento de Processos de Negócio (BPMN)</h2>
+  <p>
+    Abaixo estão mapeados os principais processos de negócio utilizando a notação BPMN:
+  </p>
+
+  <h3>3.1. Processo de Registro e Validação de Nova Despesa</h3>
+  <div class="mermaid">
+    graph TD
+    Start([Início do Registro]) --> InputData[Inserir Valor, Categoria, Data e Descrição]
+    InputData --> Validate{Dados Válidos?}
+    Validate -- Não --> ShowError[Exibir Mensagem de Erro no Input]
+    ShowError --> InputData
+    Validate -- Sim --> SaveData[Persistir Registro e Recalcular Gastos da Categoria]
+    SaveData --> CheckLimit{Gasto > Limite Configurado?}
+    CheckLimit -- Sim --> TriggerAlert[Disparar Alerta Visual Crítico/Atenção]
+    CheckLimit -- Não --> EndProcess([Fim do Registro])
+    TriggerAlert --> EndProcess
+  </div>
+
+  <h3>3.2. Processo de Configuração e Ajuste de Limites de Orçamento</h3>
+  <div class="mermaid">
+    graph TD
+    StartLimit([Início]) --> ViewLimits[Acessar Tela de Limites de Categoria]
+    ViewLimits --> InputNewLimit[Alterar Valor de Limite da Categoria]
+    InputNewLimit --> Recalculate[Recalcular Porcentagem de Consumo]
+    Recalculate --> UpdateStatus[Atualizar Status Visual: Normal / Atenção / Crítico]
+    UpdateStatus --> SaveLimit[Persistir Limites no Armazenamento Local]
+    SaveLimit --> EndLimit([Fim])
+  </div>
+
+  <h2>4. Proposta de Solução</h2>
+  <p>
+    A solução proposta é o <strong>FinTrack</strong>, uma aplicação multiplataforma composta por:
+  </p>
+  <ul>
+    <li><strong>Mobile Interface:</strong> Focada na agilidade do dia a dia, permitindo lançamentos rápidos no fluxo de
+      caixa, gerenciamento de cartões de pagamento, consulta instantânea de saldos e criação de categorias
+      personalizadas na hora da compra.</li>
+    <li><strong>Web Dashboard:</strong> Focada no gerenciamento analítico de médio e longo prazo, fornecendo gráficos
+      estendidos de evolução de caixa diária, comparativos de despesas de meses anteriores, gráficos de rosca
+      interativos de distribuição e configurações de segurança e privacidade.</li>
+  </ul>
+
+  <h2>5. Características da Solução</h2>
+  <ul>
+    <li><strong>Rápida Resposta:</strong> Tempo de interação para criação de despesa menor que 5 segundos.</li>
+    <li><strong>Persistência Descentralizada:</strong> Armazenamento local rápido que garante que os dados do usuário
+      permaneçam sob seu controle imediato, garantindo a privacidade das transações.</li>
+    <li><strong>Inteligência Visual:</strong> Mudança de cor dinâmica em tempo real nos cards de orçamento com base no
+      consumo do limite (Verde = Normal, Laranja = Atenção, Vermelho = Crítico).</li>
+  </ul>
+
+  <h2>6. Requisitos de Alto Nível (Perspectiva do Cliente)</h2>
+  <h3>6.1. Requisitos Funcionais de Negócio (RFN)</h3>
+  <ul>
+    <li><strong>RFN-01 (Registro de Despesa):</strong> O sistema deve permitir ao cliente registrar gastos contendo
+      valor, descrição, data, categoria associada e método de pagamento.</li>
+    <li><strong>RFN-02 (Controle Orçamentário):</strong> O sistema deve possibilitar a definição de limites máximos
+      mensais para cada categoria de gasto.</li>
+    <li><strong>RFN-03 (Notificação Visual):</strong> O sistema deve notificar o cliente por meio de cores de
+      advertência caso seus gastos ultrapassem 70% ou 90% do limite da categoria.</li>
+    <li><strong>RFN-04 (Dashboard Analítico):</strong> O sistema deve apresentar gráficos interativos que mostrem a
+      distribuição das despesas mensais e a evolução diária dos gastos.</li>
+    <li><strong>RFN-05 (Exportação de Dados):</strong> O sistema deve possibilitar a exportação das despesas em formatos
+      editáveis comuns (como CSV/Excel).</li>
+  </ul>
+
+  <h3>6.2. Requisitos de Qualidade / Não Funcionais (RQN)</h3>
+  <ul>
+    <li><strong>RQN-01 (Usabilidade Mobile):</strong> A interface mobile deve ser intuitiva, simulando um aplicativo
+      nativo para facilitar a digitação rápida no ponto de venda.</li>
+    <li><strong>RQN-02 (Privacidade):</strong> Os dados financeiros sensíveis do usuário não devem ser enviados para
+      servidores terceiros sem consentimento explícito.</li>
+    <li><strong>RQN-03 (Performance):</strong> O carregamento de gráficos interativos do Dashboard não deve exceder 1
+      segundo de tempo de resposta.</li>
+  </ul>
+
+</body>
+
+</html>

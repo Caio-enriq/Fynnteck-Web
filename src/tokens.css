@@ -1,0 +1,77 @@
+/* FinTrack Design Tokens — Spec-exact CSS Variables */
+:root {
+  /* Colors */
+  --color-primary: #2563EB;
+  --color-primary-dark: #1E40AF;
+  --color-primary-darker: #1D4ED8;
+  --color-primary-light: #EFF6FF;
+  --color-primary-border: #BFDBFE;
+  --color-success: #10B981;
+  --color-success-light: #DCFCE7;
+  --color-success-dark: #065F46;
+  --color-warning: #F59E0B;
+  --color-warning-light: #FFFBEB;
+  --color-warning-dark: #D97706;
+  --color-danger: #EF4444;
+  --color-danger-light: #FEF2F2;
+  --color-danger-dark: #DC2626;
+  --color-purple: #9333EA;
+  --color-purple-light: #F3E8FF;
+  --color-teal: #0D9488;
+  --color-teal-light: #F0FDFA;
+
+  --color-bg: #F8FAFC;
+  --color-bg-alt: #F1F5F9;
+  --color-card: #FFFFFF;
+  --color-border: #E2E8F0;
+  --color-border-light: #F1F5F9;
+  --color-border-muted: #CBD5E1;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+  --color-text-faint: #CBD5E1;
+
+  /* Dark (AI Insights) */
+  --color-dark-bg: #0F172A;
+  --color-dark-card: #1E293B;
+  --color-dark-muted: #334155;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-display: 700 28px/36px var(--font-family);
+  --text-h1: 700 24px/32px var(--font-family);
+  --text-h2: 600 20px/28px var(--font-family);
+  --text-h3: 600 16px/24px var(--font-family);
+  --text-body-lg: 400 16px/24px var(--font-family);
+  --text-body: 400 14px/20px var(--font-family);
+  --text-body-md: 500 14px/20px var(--font-family);
+  --text-caption: 400 12px/16px var(--font-family);
+  --text-caption-md: 500 12px/16px var(--font-family);
+  --text-label: 600 11px/16px var(--font-family);
+
+  /* Spacing (8px grid) */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0px 1px 3px rgba(0,0,0,0.08), 0px 1px 2px rgba(0,0,0,0.04);
+  --shadow-modal: 0px 20px 60px rgba(0,0,0,0.12);
+  --shadow-button: 0px 1px 2px rgba(0,0,0,0.05);
+  --shadow-fab: 0px 4px 12px rgba(37,99,235,0.4);
+  --shadow-card-blue: 0px 8px 24px rgba(37,99,235,0.25);
+  --shadow-dropdown: 0px 8px 32px rgba(0,0,0,0.12);
+}
